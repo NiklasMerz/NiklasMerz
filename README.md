@@ -1,6 +1,6 @@
 Hi I'm Niklas
 
-WebViews is my thing with Apache Cordova and I'm Co-Chair of the [W3C WebView Community Group](https://github.com/WebView-CG). I also work with Django and other open source projects.
+I'd like to work on the web, WebViews with Apache Cordova and I'm Co-Chair of the [W3C WebView Community Group](https://github.com/WebView-CG). I also work with Django and other open source projects.
 
 Check out:
 
