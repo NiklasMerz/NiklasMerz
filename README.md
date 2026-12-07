@@ -7,8 +7,8 @@ Projects:
 * [caniwebview.com](https://caniwebview.com)
 * [webcompat.dev](https://webcompat.dev)
 * [w3map.dev](https://w3map.dev)
-* [ltee.app](https://ltee.app)
 * [Servo on Android with Cordova](https://github.com/NiklasMerz/cordova-plugin-servo-webview)
+* [lteee.app](https://lteee.app)
 
 Content:
 
