@@ -2,7 +2,15 @@ Hi I'm Niklas
 
 I'd like to work on the web, WebViews with Apache Cordova and I'm Co-Chair of the [W3C WebView Community Group](https://github.com/WebView-CG). I also work with Django and other open source projects.
 
-Check out:
+Projects:
+
+* [caniwebview.com](https://caniwebview.com)
+* [webcompat.dev](https://webcompat.dev)
+* [w3map.dev](https://w3map.dev)
+* [ltee.app](https://ltee.app)
+* [Servo on Android with Cordova](https://github.com/NiklasMerz/cordova-plugin-servo-webview)
+
+Content:
 
 - [Blog](https://blog.merzlabs.com/)
 - [Talks](https://niklas.merz.dev/talks)
@@ -19,8 +27,6 @@ Check out:
 Contributions:
 
 * [Apache Cordova](https://cordova.apache.org/)
-* [caniwebview.com](https://caniwebview.com)
-* [webcompat.dev](https://webcompat.dev)
 * [W3C WebView Community Group](https://www.w3.org/community/webview/)
 * [Cordova fingerprint plugin](https://github.com/NiklasMerz/cordova-plugin-fingerprint-aio)
 * [Apache PLC4X](https://github.com/apache/plc4x)
